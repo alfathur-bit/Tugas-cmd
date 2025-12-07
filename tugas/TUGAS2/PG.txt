@@ -1,0 +1,9 @@
+
+Pinging google.com [2404:6800:4003:c0f::8a] with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 2404:6800:4003:c0f::8a:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),

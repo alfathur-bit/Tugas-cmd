@@ -1,0 +1,28 @@
+
+Tracing route to google.com [64:ff9b::4a7d:1865]
+over a maximum of 30 hops:
+
+  1    20 ms     4 ms    35 ms  2400:9800:c20:2ecf::86 
+  2     *        *        *     Request timed out.
+  3   223 ms   141 ms   159 ms  2400:9800:1e:422::2 
+  4    68 ms   140 ms   101 ms  64:ff9b::ad3:6512 
+  5   537 ms   203 ms   306 ms  64:ff9b::70d7:25cd 
+  6   208 ms   296 ms   408 ms  64:ff9b::480e:c2a5 
+  7   222 ms   308 ms   304 ms  64:ff9b::480e:de6e 
+  8   270 ms   311 ms   301 ms  64:ff9b::d155:fdff 
+  9   118 ms   205 ms   306 ms  64:ff9b::480e:e986 
+ 10   408 ms   311 ms   305 ms  64:ff9b::d8ef:314a 
+ 11   316 ms   249 ms   466 ms  64:ff9b::6caa:ed91 
+ 12   235 ms   243 ms   166 ms  64:ff9b::42f9:5e3b 
+ 13     *        *        *     Request timed out.
+ 14     *        *        *     Request timed out.
+ 15     *        *        *     Request timed out.
+ 16     *        *        *     Request timed out.
+ 17     *        *        *     Request timed out.
+ 18     *        *        *     Request timed out.
+ 19     *        *        *     Request timed out.
+ 20     *        *        *     Request timed out.
+ 21     *        *        *     Request timed out.
+ 22   116 ms   243 ms   470 ms  64:ff9b::4a7d:1865 
+
+Trace complete.

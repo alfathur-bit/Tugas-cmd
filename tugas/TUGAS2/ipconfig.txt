@@ -1,0 +1,64 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-7GAJ32A4
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-0C
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::34ee:61c0:8932:4a10%12(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 671744039
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-02-3F-FE-CC-47-40-87-1A-27
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : CE-47-40-87-1A-27
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : C2-47-40-87-1A-27
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8821CE Wireless LAN 802.11ac PCI-E NIC
+   Physical Address. . . . . . . . . : CC-47-40-87-1A-27
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2400:9800:c20:2ecf:cd46:e5e0:6509:acef(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2400:9800:c20:2ecf:892d:24d7:1848:7a94(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::aa13:45e4:22bb:7a05%6(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.135.171.27(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Minggu, 07 Desember 2025 14.33.34
+   Lease Expires . . . . . . . . . . : Minggu, 07 Desember 2025 18.22.41
+   Default Gateway . . . . . . . . . : fe80::c44e:99ff:fe0b:53a0%6
+                                       10.135.171.86
+   DHCP Server . . . . . . . . . . . : 10.135.171.86
+   DHCPv6 IAID . . . . . . . . . . . : 114050880
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-02-3F-FE-CC-47-40-87-1A-27
+   DNS Servers . . . . . . . . . . . : 10.135.171.86
+                                       2400:9800:c20:2ecf::86
+   NetBIOS over Tcpip. . . . . . . . : Enabled
